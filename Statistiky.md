@@ -1,5 +1,9 @@
 Aktualizované grafy v závěru článku  : 
 
+spreadsheet ve formátu .ods:
+
+
+
 ![](https://github.com/vizdat/covid/blob/master/01_Aktualizace_grafu_tydenni_koeficient_celkoveho_poctu_infikovanych.png)
 
 ![](https://github.com/vizdat/covid/blob/master/02_Aktualizace_grafu_tydenni_koeficient_celkoveho_poctu_obeti.png)
