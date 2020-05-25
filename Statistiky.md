@@ -1,8 +1,10 @@
 Aktualizované grafy v závěru článku  : 
 
 spreadsheet ve formátu .ods:
+[https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD.ods](https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD.ods)
 
-
+spreadsheet ve formátu .xlsx:
+[https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD.xlsx](https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD.xlsx)
 
 ![](https://github.com/vizdat/covid/blob/master/01_Aktualizace_grafu_tydenni_koeficient_celkoveho_poctu_infikovanych.png)
 
