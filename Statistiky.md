@@ -1,4 +1,4 @@
-Aktualizované grafy v závěru článku  : 
+Aktualizované grafy v závěru článku [https://www.osel.cz/11114-co-nam-mohou-prozradit-koronavirove-statistiky.html](https://www.osel.cz/11114-co-nam-mohou-prozradit-koronavirove-statistiky.html) : 
 
 spreadsheet ve formátu .ods:
 [https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD.ods](https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD.ods)
