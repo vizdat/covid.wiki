@@ -8,6 +8,7 @@ spreadsheet ve formátu .ods:
 spreadsheet ve formátu .xlsx:
 [https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD.xlsx](https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD.xlsx)
 
+Týdenní koeficient celkového počtu infikovaných je definován jako aktuální hodnota celkového (tj. kumulativního) počtu infikovaných děleno touto hodnotou o sedm dní zpět:
 ![](https://github.com/vizdat/covid/blob/master/01_Aktualizace_grafu_tydenni_koeficient_celkoveho_poctu_infikovanych.png)
 
 ![](https://github.com/vizdat/covid/blob/master/02_Aktualizace_grafu_tydenni_koeficient_celkoveho_poctu_obeti.png)
