@@ -135,6 +135,20 @@ Grafy celkového počtu infikovaných a obětí celosvětově:
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ab_celosvetove_pocet_obeti.png)
 
 
+Grafy celkového počtu infikovaných a obětí celosvětově:
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_da_EU_pocet_infikovanych_a_aktivnich_pripadu.png)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_db_EU_pocet_obeti.png)
+
+
+Grafy celkového počtu infikovaných a obětí celosvětově:
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_ea_USA_pocet_infikovanych_a_aktivnich_pripadu.png)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_eb_USA_pocet_obeti.png)
+
+
 Grafy celkového počtu infikovaných a obětí Jižní Korea:
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ba_Jizni_Korea_pocet_infikovanych_a_aktivnich_pripadu.png)
