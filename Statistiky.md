@@ -131,35 +131,35 @@ Grafy poměru celkového počtu obětí k celkovému počtu vyléčených - zem�
 
 ### Vybrané grafy
 
-Grafy celkového počtu infikovaných a obětí celosvětově:
+Grafy celkového počtu infikovaných, aktivních případů a obětí celosvětově:
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_aa_celosvetove_pocet_infikovanych_a_aktivnich_pripadu.png)
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ab_celosvetove_pocet_obeti.png)
 
 
-Grafy celkového počtu infikovaných a obětí celosvětově:
+Grafy celkového počtu infikovaných, aktivních případů a obětí EU:
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_da_EU_pocet_infikovanych_a_aktivnich_pripadu.png)
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_db_EU_pocet_obeti.png)
 
 
-Grafy celkového počtu infikovaných a obětí celosvětově:
+Grafy celkového počtu infikovaných, aktivních případů a obětí USA:
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ea_USA_pocet_infikovanych_a_aktivnich_pripadu.png)
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_eb_USA_pocet_obeti.png)
 
 
-Grafy celkového počtu infikovaných a obětí Jižní Korea:
+Grafy celkového počtu infikovaných, aktivních případů a obětí Jižní Korea:
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ba_Jizni_Korea_pocet_infikovanych_a_aktivnich_pripadu.png)
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_bb_Jizni_Korea_pocet_obeti.png)
 
 
-Grafy celkového počtu infikovaných a obětí Česká Republika:
+Grafy celkového počtu infikovaných, aktivních případů a obětí Česká Republika:
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ca_Ceska_Republika_pocet_infikovanych_a_aktivnich_pripadu.png)
 
