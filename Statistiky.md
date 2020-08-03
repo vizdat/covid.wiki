@@ -24,7 +24,6 @@ Týdenní koeficient celkového počtu infikovaných je definovaný jako aktuál
 
 ![](https://github.com/vizdat/covid/blob/master/01_iK_aa_sp_Tydenni_koeficient_celkoveho_poctu_infikovanych.png)
 
-![](https://github.com/vizdat/covid/blob/master/01_iK_aa_sp_Tydenni_koeficient_celkoveho_poctu_infikovanych.svg)
 
 
 ### Týdenní koeficient celkového počtu obětí
