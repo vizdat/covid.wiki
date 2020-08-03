@@ -28,37 +28,37 @@ Týdenní koeficient celkového počtu infikovaných je definovaný jako aktuál
 
 Týdenní koeficient celkového počtu obětí je definován jako aktuální hodnota celkového (tj. kumulativního) počtu obětí děleno touto hodnotou o sedm dní zpět. Jeho význam je analogický významu týdenního koeficientu celkového počtu infikovaných, nyní ale pro celkový počet obětí:
 
-![](https://github.com/vizdat/covid/blob/master/02_oK_aa_sp_Tydenni_koeficient_celkoveho_poctu_obeti.png)
+![](https://github.com/vizdat/covid/blob/master/02_oK_aa_sp_Tydenni_koeficient_celkoveho_poctu_obeti.svg)
 
 
 ### Počet obětí na milión obyvatel
 
 Grafy počtu obětí na milión obyvatel - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/03_oM_aa_sp_Pocet_obeti_na_milion_obyvatel.png)
+![](https://github.com/vizdat/covid/blob/master/03_oM_aa_sp_Pocet_obeti_na_milion_obyvatel.svg)
 
-![](https://github.com/vizdat/covid/blob/master/03_oM_ab_sp_Pocet_obeti_na_milion_obyvatel_omezene_meritko.png)
+![](https://github.com/vizdat/covid/blob/master/03_oM_ab_sp_Pocet_obeti_na_milion_obyvatel_omezene_meritko.svg)
 
 Grafy počtu obětí na milión obyvatel - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/03_oM_ba_EU_Pocet_obeti_na_milion_obyvatel.png)
+![](https://github.com/vizdat/covid/blob/master/03_oM_ba_EU_Pocet_obeti_na_milion_obyvatel.svg)
 
-![](https://github.com/vizdat/covid/blob/master/03_oM_bb_EU_Pocet_obeti_na_milion_obyvatel_omezene_meritko.png)
+![](https://github.com/vizdat/covid/blob/master/03_oM_bb_EU_Pocet_obeti_na_milion_obyvatel_omezene_meritko.svg)
 
 
 ### Počet infikovaných na milión obyvatel
 
 Grafy počtu infikovaných na milión obyvatel - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/05_iM_aa_sp_Pocet_infikovanych_na_milion_obyvatel.png)
+![](https://github.com/vizdat/covid/blob/master/05_iM_aa_sp_Pocet_infikovanych_na_milion_obyvatel.svg)
 
-![](https://github.com/vizdat/covid/blob/master/05_iM_ab_sp_Pocet_infikovanych_na_milion_obyvatel_omezene_meritko.png)
+![](https://github.com/vizdat/covid/blob/master/05_iM_ab_sp_Pocet_infikovanych_na_milion_obyvatel_omezene_meritko.svg)
 
 Grafy počtu infikovaných na milión obyvatel - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/05_iM_ba_EU_Pocet_infikovanych_na_milion_obyvatel.png)
+![](https://github.com/vizdat/covid/blob/master/05_iM_ba_EU_Pocet_infikovanych_na_milion_obyvatel.svg)
 
-![](https://github.com/vizdat/covid/blob/master/05_iM_bb_EU_Pocet_infikovanych_na_milion_obyvatel_omezene_meritko.png)
+![](https://github.com/vizdat/covid/blob/master/05_iM_bb_EU_Pocet_infikovanych_na_milion_obyvatel_omezene_meritko.svg)
 
 
 ### Počet vyléčených na milión obyvatel
@@ -66,13 +66,13 @@ Grafy počtu infikovaných na milión obyvatel - země EU:
 Co se týče počtu vyléčených, ne všechny země aktualizují tento údaj pravidelně (např. Norsko tento údaj aktualizovalo jen několikrát), některé jiné země tento údaj přestaly aktualizovat až po dlouhé době (Španělsko), další země tento údaj neposkytují vůbec, anebo je zavádějící - např. Velká Británie uvádí počty vyléčených pouze pro území typu Gibraltar atd., ale ne pro vlastní Británii,  ještě jiné ho zpětně anulovaly (Švédsko, které ale i před anulováním aktualizovalo počet vyléčených velice zřídka) - proto tyto země v tomto grafu nefigurují. Státy USA tento údaj neposkytují jednotlivě, ale USA jako celek uvádí sumární údaj. V grafu jsou uvedeny jen země, které tento údaj aktualizují celkem pravidelně.
 Graf počtu vyléčených na milión obyvatel - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/07_vM_aa_sp_Pocet_vylecenych_na_milion_obyvatel.png)
+![](https://github.com/vizdat/covid/blob/master/07_vM_aa_sp_Pocet_vylecenych_na_milion_obyvatel.svg)
 
 Grafy počtu vyléčených na milión obyvatel - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/07_vM_ba_EU_Pocet_vylecenych_na_milion_obyvatel.png)
+![](https://github.com/vizdat/covid/blob/master/07_vM_ba_EU_Pocet_vylecenych_na_milion_obyvatel.svg)
 
-![](https://github.com/vizdat/covid/blob/master/07_vM_bb_EU_Pocet_vylecenych_na_milion_obyvatel_omezene_meritko.png)
+![](https://github.com/vizdat/covid/blob/master/07_vM_bb_EU_Pocet_vylecenych_na_milion_obyvatel_omezene_meritko.svg)
 
 
 ### Počet aktivních případů na milión obyvatel
@@ -80,15 +80,15 @@ Grafy počtu vyléčených na milión obyvatel - země EU:
 Počet aktivních případů se počítá jako počet infikovaných minus počet obětí minus počet vyléčených, je tedy nutné jeho relevanci porovnávat s tím, jestli daná země pravidelně aktualizuje počet vyléčených - pokud ne, tak potom je počet aktivních případů relevantní pouze ke dnům, ve kterých došlo k aktualizaci počtu vyléčených pro danou zemi (viz graf počtu vyléčených), zatímco v ostatních dnech vychází nadhodnocený (protože v těchto dnech se odečítá menší hodnota počtu vyléčených, než jaká by byla, pokud by se počet vyléčených pravidelně aktualizoval).
 Graf počtu aktivních případů na milión obyvatel - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/08_aM_aa_sp_Pocet_aktivnich_pripadu_na_milion_obyvatel.png)
+![](https://github.com/vizdat/covid/blob/master/08_aM_aa_sp_Pocet_aktivnich_pripadu_na_milion_obyvatel.svg)
 
-![](https://github.com/vizdat/covid/blob/master/08_aM_ab_sp_Pocet_aktivnich_pripadu_na_milion_obyvatel_omezene_meritko.png)
+![](https://github.com/vizdat/covid/blob/master/08_aM_ab_sp_Pocet_aktivnich_pripadu_na_milion_obyvatel_omezene_meritko.svg)
 
 Grafy počtu aktivních případů na milión obyvatel - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/08_aM_ba_EU_Pocet_aktivnich_pripadu_na_milion_obyvatel.png)
+![](https://github.com/vizdat/covid/blob/master/08_aM_ba_EU_Pocet_aktivnich_pripadu_na_milion_obyvatel.svg)
 
-![](https://github.com/vizdat/covid/blob/master/08_aM_bb_EU_Pocet_aktivnich_pripadu_na_milion_obyvatel_omezene_meritko.png)
+![](https://github.com/vizdat/covid/blob/master/08_aM_bb_EU_Pocet_aktivnich_pripadu_na_milion_obyvatel_omezene_meritko.svg)
 
 
 ### Poměr celkového počtu obětí k 5 dní zpožděnému celkovému počtu infikovaných
@@ -99,15 +99,15 @@ Hodnota tohoto poměru i hodnota finální smrtnosti se může pro jednotlivé z
 
 Grafy poměru celkového počtu obětí k 5 dní zpožděnému celkovému počtu infikovaných - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/10_o2i5d_aa_sp_Pomer_obeti_k_5_dni_zpozdenemu_poctu_infikovanych.png)
+![](https://github.com/vizdat/covid/blob/master/10_o2i5d_aa_sp_Pomer_obeti_k_5_dni_zpozdenemu_poctu_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/10_o2i5d_ab_sp_Pomer_obeti_k_5_dni_zpozdenemu_poctu_infikovanych_omezene_meritko.png)
+![](https://github.com/vizdat/covid/blob/master/10_o2i5d_ab_sp_Pomer_obeti_k_5_dni_zpozdenemu_poctu_infikovanych_omezene_meritko.svg)
 
 Grafy poměru celkového počtu obětí k 5 dní zpožděnému celkovému počtu infikovaných - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/10_o2i5d_ba_EU_Pomer_obeti_k_5_dni_zpozdenemu_poctu_infikovanych.png)
+![](https://github.com/vizdat/covid/blob/master/10_o2i5d_ba_EU_Pomer_obeti_k_5_dni_zpozdenemu_poctu_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/10_o2i5d_bb_EU_Pomer_obeti_k_5_dni_zpozdenemu_poctu_infikovanych_omezene_meritko.png)
+![](https://github.com/vizdat/covid/blob/master/10_o2i5d_bb_EU_Pomer_obeti_k_5_dni_zpozdenemu_poctu_infikovanych_omezene_meritko.svg)
 
 
 ### Poměr celkového počtu obětí k celkovému počtu vyléčených
@@ -117,49 +117,49 @@ Toto ovšem platí po skončení epidemie, a tento poměr se od smrtnosti liší
 
 Grafy poměru celkového počtu obětí k celkovému počtu vyléčených - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/12_o2v_aa_sp_Pomer_obeti_k_poctu_vylecenych.png)
+![](https://github.com/vizdat/covid/blob/master/12_o2v_aa_sp_Pomer_obeti_k_poctu_vylecenych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/12_o2v_ab_sp_Pomer_obeti_k_poctu_vylecenych_omezene_meritko.png)
+![](https://github.com/vizdat/covid/blob/master/12_o2v_ab_sp_Pomer_obeti_k_poctu_vylecenych_omezene_meritko.svg)
 
 Grafy poměru celkového počtu obětí k celkovému počtu vyléčených - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/12_o2v_ba_EU_Pomer_obeti_k_poctu_vylecenych.png)
+![](https://github.com/vizdat/covid/blob/master/12_o2v_ba_EU_Pomer_obeti_k_poctu_vylecenych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/12_o2v_bb_EU_Pomer_obeti_k_poctu_vylecenych_omezene_meritko.png)
+![](https://github.com/vizdat/covid/blob/master/12_o2v_bb_EU_Pomer_obeti_k_poctu_vylecenych_omezene_meritko.svg)
 
 
 ### Vybrané grafy
 
 Grafy celkového počtu infikovaných, aktivních případů a obětí celosvětově:
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_aa_celosvetove_pocet_infikovanych_a_aktivnich_pripadu.png)
+![](https://github.com/vizdat/covid/blob/master/30_spc_aa_celosvetove_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ab_celosvetove_pocet_obeti.png)
+![](https://github.com/vizdat/covid/blob/master/30_spc_ab_celosvetove_pocet_obeti.svg)
 
 
 Grafy celkového počtu infikovaných, aktivních případů a obětí EU:
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_da_EU_pocet_infikovanych_a_aktivnich_pripadu.png)
+![](https://github.com/vizdat/covid/blob/master/30_spc_da_EU_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_db_EU_pocet_obeti.png)
+![](https://github.com/vizdat/covid/blob/master/30_spc_db_EU_pocet_obeti.svg)
 
 
 Grafy celkového počtu infikovaných, aktivních případů a obětí USA:
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ea_USA_pocet_infikovanych_a_aktivnich_pripadu.png)
+![](https://github.com/vizdat/covid/blob/master/30_spc_ea_USA_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_eb_USA_pocet_obeti.png)
+![](https://github.com/vizdat/covid/blob/master/30_spc_eb_USA_pocet_obeti.svg)
 
 
 Grafy celkového počtu infikovaných, aktivních případů a obětí Jižní Korea:
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ba_Jizni_Korea_pocet_infikovanych_a_aktivnich_pripadu.png)
+![](https://github.com/vizdat/covid/blob/master/30_spc_ba_Jizni_Korea_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_bb_Jizni_Korea_pocet_obeti.png)
+![](https://github.com/vizdat/covid/blob/master/30_spc_bb_Jizni_Korea_pocet_obeti.svg)
 
 
 Grafy celkového počtu infikovaných, aktivních případů a obětí Česká Republika:
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ca_Ceska_Republika_pocet_infikovanych_a_aktivnich_pripadu.png)
+![](https://github.com/vizdat/covid/blob/master/30_spc_ca_Ceska_Republika_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_cb_Ceska_Republika_pocet_obeti.png)
+![](https://github.com/vizdat/covid/blob/master/30_spc_cb_Ceska_Republika_pocet_obeti.svg)
