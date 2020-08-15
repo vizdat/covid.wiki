@@ -18,21 +18,6 @@ nadále už neaktualizované verze spreadsheetů:
 Ve všech grafech níže označuje popisek "EU_staré země" země EU před jejím rozšířením v roce 2003, zatímco popisek "EU_nové země" označuje země přijaté v roce 2003 a později.
 
 
-### Týdenní koeficient celkového počtu infikovaných
-
-Týdenní koeficient celkového počtu infikovaných je definovaný jako aktuální hodnota celkového (tj. kumulativního) počtu infikovaných děleno touto hodnotou o sedm dní zpět. Význam této hodnoty je analogický "rychlostnímu stupni" šíření nákazy - pokud tato hodnota zůstává v nějakém období zhruba konstantní a větší než 1, potom v tomto období probíhá zhruba exponenciální růst celkového počtu infikovaných. Pokud tato hodnota roste, pak je růst celkového počtu infikovaných dokonce ještě rychlejší než exponenciální, pokud klesá, pak je pomalejší, než exponenciální:
-
-![](https://github.com/vizdat/covid/blob/master/01_iK_aa_sp_Tydenni_koeficient_celkoveho_poctu_infikovanych.svg)
-![](https://github.com/vizdat/covid/blob/master/01_iK_ab_sp_Tydenni_koeficient_celkoveho_poctu_infikovanych_omezene_meritko.svg)
-
-### Týdenní koeficient celkového počtu obětí
-
-Týdenní koeficient celkového počtu obětí je definován jako aktuální hodnota celkového (tj. kumulativního) počtu obětí děleno touto hodnotou o sedm dní zpět. Jeho význam je analogický významu týdenního koeficientu celkového počtu infikovaných, nyní ale pro celkový počet obětí:
-
-![](https://github.com/vizdat/covid/blob/master/02_oK_aa_sp_Tydenni_koeficient_celkoveho_poctu_obeti.svg)
-![](https://github.com/vizdat/covid/blob/master/02_oK_ab_sp_Tydenni_koeficient_celkoveho_poctu_obeti_omezene_meritko.svg)
-
-
 ### Počet obětí na milión obyvatel
 
 Grafy počtu obětí na milión obyvatel - výběr zemí:
@@ -128,6 +113,21 @@ Grafy poměru celkového počtu obětí k celkovému počtu vyléčených - zem�
 ![](https://github.com/vizdat/covid/blob/master/12_o2v_ba_EU_Pomer_obeti_k_poctu_vylecenych.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/12_o2v_bb_EU_Pomer_obeti_k_poctu_vylecenych_omezene_meritko.svg)
+
+
+### Týdenní koeficient celkového počtu infikovaných
+
+Týdenní koeficient celkového počtu infikovaných je definovaný jako aktuální hodnota celkového (tj. kumulativního) počtu infikovaných děleno touto hodnotou o sedm dní zpět. Význam této hodnoty je analogický "rychlostnímu stupni" šíření nákazy - pokud tato hodnota zůstává v nějakém období zhruba konstantní a větší než 1, potom v tomto období probíhá zhruba exponenciální růst celkového počtu infikovaných. Pokud tato hodnota roste, pak je růst celkového počtu infikovaných dokonce ještě rychlejší než exponenciální, pokud klesá, pak je pomalejší, než exponenciální:
+
+![](https://github.com/vizdat/covid/blob/master/01_iK_aa_sp_Tydenni_koeficient_celkoveho_poctu_infikovanych.svg)
+![](https://github.com/vizdat/covid/blob/master/01_iK_ab_sp_Tydenni_koeficient_celkoveho_poctu_infikovanych_omezene_meritko.svg)
+
+### Týdenní koeficient celkového počtu obětí
+
+Týdenní koeficient celkového počtu obětí je definován jako aktuální hodnota celkového (tj. kumulativního) počtu obětí děleno touto hodnotou o sedm dní zpět. Jeho význam je analogický významu týdenního koeficientu celkového počtu infikovaných, nyní ale pro celkový počet obětí:
+
+![](https://github.com/vizdat/covid/blob/master/02_oK_aa_sp_Tydenni_koeficient_celkoveho_poctu_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/02_oK_ab_sp_Tydenni_koeficient_celkoveho_poctu_obeti_omezene_meritko.svg)
 
 
 ### Vybrané grafy
