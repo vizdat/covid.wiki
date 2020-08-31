@@ -30,7 +30,7 @@ Grafy celkového počtu infikovaných, aktivních případů, vyléčených, ob�
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ec_USA_pomer_obeti_k_infikovanym.svg)
 
 
-**Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí a poměru počtu obětí k několik dní zpožděnému počtu infikovaných USA:**
+**Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí a poměru počtu obětí k několik dní zpožděnému počtu infikovaných Indie:**
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_fa_Indie_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
@@ -39,7 +39,7 @@ Grafy celkového počtu infikovaných, aktivních případů, vyléčených, ob�
 ![](https://github.com/vizdat/covid/blob/master/30_spc_fc_Indie_pomer_obeti_k_infikovanym.svg)
 
 
-**Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí a poměru počtu obětí k několik dní zpožděnému počtu infikovaných USA:**
+**Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí a poměru počtu obětí k několik dní zpožděnému počtu infikovaných Brazílie:**
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ga_Brazilie_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
