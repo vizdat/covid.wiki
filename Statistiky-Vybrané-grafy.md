@@ -85,6 +85,10 @@ Grafy celkového počtu infikovaných, aktivních případů, vyléčených, ob�
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ca_Ceska_Republika_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
+![](https://github.com/vizdat/covid/blob/master/30_spc_cd_Ceska_Republika_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+
 ![](https://github.com/vizdat/covid/blob/master/30_spc_cb_Ceska_Republika_pocet_obeti.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_ce_Ceska_Republika_prirustek_obeti.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_cc_Ceska_Republika_pomer_obeti_k_infikovanym.svg)
