@@ -72,7 +72,11 @@ Grafy celkového počtu infikovaných, aktivních případů, vyléčených, ob�
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ba_Jizni_Korea_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
+![](https://github.com/vizdat/covid/blob/master/30_spc_bd_Jizni_Korea_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+
 ![](https://github.com/vizdat/covid/blob/master/30_spc_bb_Jizni_Korea_pocet_obeti.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_be_Jizni_Korea_prirustek_obeti.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_bc_Jizni_Korea_pomer_obeti_k_infikovanym.svg)
 
