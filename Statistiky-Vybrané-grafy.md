@@ -7,13 +7,13 @@ Grafy celkového počtu infikovaných, aktivních případů, vyléčených, ob�
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_aa_celosvetove_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ab_celosvetove_pocet_obeti.svg)
-
-![](https://github.com/vizdat/covid/blob/master/30_spc_ac_celosvetove_pomer_obeti_k_infikovanym.svg)
-
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ad_celosvetove_prirustek_infikovanych_a_aktivnich_pripadu.svg)
 
+![](https://github.com/vizdat/covid/blob/master/30_spc_ab_celosvetove_pocet_obeti.svg)
+
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ae_celosvetove_prirustek_obeti.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_ac_celosvetove_pomer_obeti_k_infikovanym.svg)
 
 
 **Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí a poměru počtu obětí k několik dní zpožděnému počtu infikovaných EU:**
