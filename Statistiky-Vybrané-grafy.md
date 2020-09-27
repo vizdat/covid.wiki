@@ -20,7 +20,11 @@ Grafy celkového počtu infikovaných, aktivních případů, vyléčených, ob�
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_da_EU_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
+![](https://github.com/vizdat/covid/blob/master/30_spc_dd_EU_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+
 ![](https://github.com/vizdat/covid/blob/master/30_spc_db_EU_pocet_obeti.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_de_EU_prirustek_obeti.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_dc_EU_pomer_obeti_k_infikovanym.svg)
 
