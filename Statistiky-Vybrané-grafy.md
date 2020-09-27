@@ -1,6 +1,6 @@
 ### Vybrané grafy
 
-Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí a poměru počtu obětí k několik dní zpožděnému počtu infikovaných. Poměr počtu obětí k několik dní zpožděnému počtu infikovaných konverguje k výsledné smrtnosti. Tento poměr je lépe vykreslit pro více možných zpoždění. V grafech jsou proto tyto poměry vyneseny pro 0 až 14 dní zpoždění (tedy patnáct různých křivek). Ke konci epidemie všech těchto patnáct křivek musí pro danou zemi konvergovat k výsledné smrtnosti, zatímco v průběhu epidemie udává rozptyl mezi křivkami maximální neurčitost pro smrtnost v dané zemi. Hodnota této smrtnosti se může v čase vyvíjet (např. pokud se daří efektivněji léčit onemocnění a tím i snižovat mortalitu), a také se může výrazně lišit mezi různými zeměmi (což nejčastěji koresponduje s tím, jak početná má ta která země zranitelné skupiny obyvatel, a také jak dobře je umí ochránit).
+Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků a poměru počtu obětí k několik dní zpožděnému počtu infikovaných. Poměr počtu obětí k několik dní zpožděnému počtu infikovaných konverguje k výsledné smrtnosti. Tento poměr je lépe vykreslit pro více možných zpoždění. V grafech jsou proto tyto poměry vyneseny pro 0 až 14 dní zpoždění (tedy patnáct různých křivek). Ke konci epidemie všech těchto patnáct křivek musí pro danou zemi konvergovat k výsledné smrtnosti, zatímco v průběhu epidemie udává rozptyl mezi křivkami maximální neurčitost pro smrtnost v dané zemi. Hodnota této smrtnosti se může v čase vyvíjet (např. pokud se daří efektivněji léčit onemocnění a tím i snižovat mortalitu), a také se může výrazně lišit mezi různými zeměmi (což nejčastěji koresponduje s tím, jak početná má ta která země zranitelné skupiny obyvatel, a také jak dobře je umí ochránit).
 
 
 **Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí a poměru počtu obětí k několik dní zpožděnému počtu infikovaných celosvětově:**
@@ -10,6 +10,10 @@ Grafy celkového počtu infikovaných, aktivních případů, vyléčených, ob�
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ab_celosvetove_pocet_obeti.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ac_celosvetove_pomer_obeti_k_infikovanym.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_ad_celosvetove_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_ae_celosvetove_prirustek_obeti.svg)
 
 
 **Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí a poměru počtu obětí k několik dní zpožděnému počtu infikovaných EU:**
