@@ -59,7 +59,11 @@ Grafy celkového počtu infikovaných, aktivních případů, vyléčených, ob�
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ga_Brazilie_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
+![](https://github.com/vizdat/covid/blob/master/30_spc_gd_Brazilie_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+
 ![](https://github.com/vizdat/covid/blob/master/30_spc_gb_Brazilie_pocet_obeti.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_ge_Brazilie_prirustek_obeti.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_gc_Brazilie_pomer_obeti_k_infikovanym.svg)
 
