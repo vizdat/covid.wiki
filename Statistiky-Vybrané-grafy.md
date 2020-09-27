@@ -46,7 +46,11 @@ Grafy celkového počtu infikovaných, aktivních případů, vyléčených, ob�
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_fa_Indie_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
+![](https://github.com/vizdat/covid/blob/master/30_spc_fd_Indie_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+
 ![](https://github.com/vizdat/covid/blob/master/30_spc_fb_Indie_pocet_obeti.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_fe_Indie_prirustek_obeti.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_fc_Indie_pomer_obeti_k_infikovanym.svg)
 
