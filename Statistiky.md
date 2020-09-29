@@ -121,6 +121,7 @@ Týdenní koeficient celkového počtu infikovaných je definovaný jako aktuál
 
 ![](https://github.com/vizdat/covid/blob/master/01_iK_aa_sp_Tydenni_koeficient_celkoveho_poctu_infikovanych.svg)
 ![](https://github.com/vizdat/covid/blob/master/01_iK_ab_sp_Tydenni_koeficient_celkoveho_poctu_infikovanych_omezene_meritko.svg)
+![](https://github.com/vizdat/covid/blob/master/01_iK_ba_EU_Tydenni_koeficient_celkoveho_poctu_infikovanych.svg)
 
 ### Týdenní koeficient celkového počtu obětí
 
@@ -128,6 +129,7 @@ Týdenní koeficient celkového počtu obětí je definován jako aktuální hod
 
 ![](https://github.com/vizdat/covid/blob/master/02_oK_aa_sp_Tydenni_koeficient_celkoveho_poctu_obeti.svg)
 ![](https://github.com/vizdat/covid/blob/master/02_oK_ab_sp_Tydenni_koeficient_celkoveho_poctu_obeti_omezene_meritko.svg)
+![](https://github.com/vizdat/covid/blob/master/02_oK_ba_EU_Tydenni_koeficient_celkoveho_poctu_obeti.svg)
 
 
 ### Vybrané grafy
