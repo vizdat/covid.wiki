@@ -51,6 +51,7 @@ Grafy počtu obětí na milión obyvatel - země EU:
 ### Počet vyléčených na milión obyvatel
 
 Co se týče počtu vyléčených, ne všechny země aktualizují tento údaj pravidelně (např. Norsko tento údaj aktualizovalo jen několikrát), některé jiné země tento údaj přestaly aktualizovat až po dlouhé době (Španělsko), další země tento údaj neposkytují vůbec, anebo je zavádějící - např. Velká Británie uvádí počty vyléčených pouze pro území typu Gibraltar atd., ale ne pro vlastní Británii,  ještě jiné ho zpětně anulovaly (Švédsko, které ale i před anulováním aktualizovalo počet vyléčených velice zřídka) - proto tyto země v tomto grafu nefigurují. Státy USA tento údaj neposkytují jednotlivě, ale USA jako celek uvádí sumární údaj. V grafu jsou uvedeny jen země, které tento údaj aktualizují celkem pravidelně.
+
 Graf počtu vyléčených na milión obyvatel - výběr zemí:
 
 ![](https://github.com/vizdat/covid/blob/master/07_vM_aa_sp_Pocet_vylecenych_na_milion_obyvatel.svg)
@@ -65,6 +66,7 @@ Grafy počtu vyléčených na milión obyvatel - země EU:
 ### Počet aktivních případů na milión obyvatel
 
 Počet aktivních případů se počítá jako počet infikovaných minus počet obětí minus počet vyléčených, je tedy nutné jeho relevanci porovnávat s tím, jestli daná země pravidelně aktualizuje počet vyléčených - pokud ne, tak potom je počet aktivních případů relevantní pouze ke dnům, ve kterých došlo k aktualizaci počtu vyléčených pro danou zemi (viz graf počtu vyléčených), zatímco v ostatních dnech vychází nadhodnocený (protože v těchto dnech se odečítá menší hodnota počtu vyléčených, než jaká by byla, pokud by se počet vyléčených pravidelně aktualizoval).
+
 Graf počtu aktivních případů na milión obyvatel - výběr zemí:
 
 ![](https://github.com/vizdat/covid/blob/master/08_aM_aa_sp_Pocet_aktivnich_pripadu_na_milion_obyvatel.svg)
