@@ -67,7 +67,7 @@ Grafy počtu vyléčených na milión obyvatel - země EU:
 
 Počet aktivních případů se počítá jako počet infikovaných minus počet obětí minus počet vyléčených, je tedy nutné jeho relevanci porovnávat s tím, jestli daná země pravidelně aktualizuje počet vyléčených - pokud ne, tak potom je počet aktivních případů relevantní pouze ke dnům, ve kterých došlo k aktualizaci počtu vyléčených pro danou zemi (viz graf počtu vyléčených), zatímco v ostatních dnech vychází nadhodnocený (protože v těchto dnech se odečítá menší hodnota počtu vyléčených, než jaká by byla, pokud by se počet vyléčených pravidelně aktualizoval).
 
-Graf počtu aktivních případů na milión obyvatel - výběr zemí:
+Grafy počtu aktivních případů na milión obyvatel - výběr zemí:
 
 ![](https://github.com/vizdat/covid/blob/master/08_aM_aa_sp_Pocet_aktivnich_pripadu_na_milion_obyvatel.svg)
 
