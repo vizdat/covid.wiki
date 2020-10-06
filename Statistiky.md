@@ -86,13 +86,13 @@ Smrtnost epidemie se dá určit až po jejím skončení jako poměr celkového 
 Použitý poměr celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných z podstaty své definice automaticky přechází v hodnotu smrtnosti u těch zemí, které už jsou blízko konci epidemie, tj. u kterých jsou už velmi malé přírůstky počtu obětí i infikovaných - proto tento poměr můžeme brát coby smrtnost epidemie v zemích, jako je třeba Jižní Korea a podobné země, které vykazují saturovanou nebo už téměř se nezvyšující se křivku pro počet obětí a infikovaných.
 Hodnota tohoto poměru i hodnota finální smrtnosti se může pro jednotlivé země i významně lišit v závislosti na tom, jaké je rozložení infikovaných vzhledem ke zranitelným skupinám obyvatel, tedy velmi starým a polymorbidním lidem - země, kterým se podařilo tyto zranitelné skupiny dobře ochránit, vykazují logicky výrazně nižší smrtnost, než země, kde např. koronavirus pronikl do domovů seniorů atd.. 
 
-Grafy poměru celkového počtu obětí k 5 dní zpožděnému celkovému počtu infikovaných - výběr zemí:
+Grafy poměru celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných - výběr zemí:
 
 ![](https://github.com/vizdat/covid/blob/master/10_o2i18d_aa_sp_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/10_o2i18d_ab_sp_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych_omezene_meritko.svg)
 
-Grafy poměru celkového počtu obětí k 5 dní zpožděnému celkovému počtu infikovaných - země EU:
+Grafy poměru celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných - země EU:
 
 ![](https://github.com/vizdat/covid/blob/master/10_o2i18d_ba_EU_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych.svg)
 
