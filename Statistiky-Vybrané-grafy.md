@@ -81,7 +81,7 @@ Grafy celkového počtu infikovaných, aktivních případů, vyléčených, ob�
 ![](https://github.com/vizdat/covid/blob/master/30_spc_bc_Jizni_Korea_pomer_obeti_k_infikovanym.svg)
 
 
-### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků a poměru počtu obětí k několik dní zpožděnému počtu infikovaných - Česká Republika
+### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků a poměru počtu obětí k několik dní zpožděnému počtu infikovaných česká republika
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ca_Ceska_Republika_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
