@@ -84,8 +84,10 @@ Grafy počtu aktivních případů na milión obyvatel - země EU:
 
 ### Poměr celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných
 
-Smrtnost epidemie se dá určit až po jejím skončení jako poměr celkového počtu obětí k celkovému počtu infikovaných. V průběhu epidemie je možné použít jako orientační ukazatel poměr aktuálního celkového počtu obětí k několik dní zpožděnému celkovému počtu infikovaných, kde počet dní zpoždění odpovídá průměrnému počtu dní od prokázání nákazy k úmrtí. Z počátku epidemie vycházela jako optimální hodnota pro toto zpoždění 5 dní, protože tato hodnota tehdy nejlépe korelovala s prodlevou mezi hodnotami týdenního koeficientu celkového počtu obětí a týdenního koeficientu celkového počtu infikovaných, kteréžto ukazatele by měly být v ideálním případě vůči sobě posunuty právě o průměrný počet dní mezi nákazou a úmrtím. Dnes už je tomu jinak a zpoždění mezi nárůstem počtu infikovaných a jemu odpovídajícím nárůstem počtu obětí se pohybuje kolem několika týdnů, nejvíce sedí doba kolem 18 dní zpoždění. Za prodloužením této doby z původních 5 dní stojí také to, že zpočátku epidemie bylo málo testů, proto vykazovaný počet infikovaných byl vlastně ve skluzu za skutečností, zatímco počet obětí nikoliv, protože ty se určovaly s mnohem větší jistotou. V dnešní době se každopádně níže uvedené poměry celkového počtu obětí ke zpožděnému celkovému počtu infikovaných liší pro různé hodnoty zpoždění velice málo.
-Použitý poměr celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných z podstaty své definice automaticky přechází v hodnotu smrtnosti u těch zemí, které už jsou blízko konci epidemie, tj. u kterých jsou už velmi malé přírůstky počtu obětí i infikovaných - proto tento poměr můžeme brát coby smrtnost epidemie v zemích, jako je třeba Jižní Korea a podobné země, které vykazují saturovanou nebo už téměř se nezvyšující se křivku pro počet obětí a infikovaných.
+Smrtnost epidemie se dá určit až po jejím skončení jako poměr celkového počtu obětí k celkovému počtu infikovaných. V průběhu epidemie je možné použít jako orientační ukazatel poměr aktuálního celkového počtu obětí k několik dní zpožděnému celkovému počtu infikovaných, kde počet dní zpoždění odpovídá průměrnému počtu dní od diagnózy k úmrtí. Počet dní zpoždění, který vede k nejlepšímu odhadu pro smrtnost epidemie, se v průběhu času postupně prodlužoval, což bylo způsobeno jednak tím, že zpočátku epidemie bylo málo testů, takže vykazovaný počet infikovaných byl ve skluzu za skutečností, zatímco počet obětí se určoval s mnohem větší jistotou, a jednak také postupným zlepšováním lékařské péče, což v důsledku vedlo k prodloužení doby přežití. V současnosti vychází hodnota zpoždění vedoucí k nejlepšímu odhadu smrtnosti někde kolem 18 dní, kterážto hodnota vychází z mediánu pro období mezi diagnózou a úmrtím.
+
+Použitý poměr celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných z podstaty své definice automaticky přechází v hodnotu smrtnosti u těch zemí, které už jsou blízko konci epidemie, tj. u kterých jsou už velmi malé přírůstky počtu obětí i infikovaných - proto tento poměr můžeme brát coby smrtnost epidemie v zemích, jako je třeba Jižní Korea a podobné země, které vykazují saturovanou nebo už téměř se nezvyšující se křivku pro počet obětí a infikovaných. Ke konci epidemie, obecněji v obdobích epidemie po dlouhodobějším poklesu přírůstků nových infikovaných i obětí, se každopádně poměr celkového počtu obětí ke zpožděnému celkovému počtu infikovaných liší pro různé hodnoty zpoždění velice málo.
+
 Hodnota tohoto poměru i hodnota finální smrtnosti se může pro jednotlivé země i významně lišit v závislosti na tom, jaké je rozložení infikovaných vzhledem ke zranitelným skupinám obyvatel, tedy velmi starým a polymorbidním lidem - země, kterým se podařilo tyto zranitelné skupiny dobře ochránit, vykazují logicky výrazně nižší smrtnost, než země, kde např. koronavirus pronikl do domovů seniorů atd.. 
 
 Grafy poměru celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných - výběr zemí:
@@ -119,24 +121,6 @@ Grafy poměru celkového počtu obětí k celkovému počtu vyléčených - zem�
 ![](https://github.com/vizdat/covid/blob/master/12_o2v_bb_EU_Pomer_obeti_k_poctu_vylecenych_omezene_meritko.svg)
 
 
-### Poměr počtu infikovaných za posledních a předchozích 7 dní
-
-Poměr počtu infikovaných za posledních a předchozích n dní je jedním z možných měřítek, které můžeme použít pro ohodnocení aktuální rychlosti šíření epidemie. Pokud je tento poměr menší než jedna, epidemie ustupuje, protože za posledních n dní přibylo méně infikovaných než za n dní ještě předtím (tedy v období mezi 2n a n dny zpětně). Pokud je naopak tento poměr větší než jedna, epidemie stále zrychluje. 
-
-Vhodnou volbou hodnoty n lze navíc získat celkem dobrou aproximaci tzv. reprodukčního čísla R (viz např. zde https://cs.wikipedia.org/wiki/Reproduk%C4%8Dn%C3%AD_%C4%8D%C3%ADslo nebo zde https://en.wikipedia.org/wiki/Basic_reproduction_number ). Je zde ale důležitý rozdíl - hodnota reprodukčního čísla R  je závislá na použitém epidemiologickém modelu (nejjednodušší epidemiologické modely - výčet samozřejmě není zdaleka úplný - viz zde https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology či zde https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_disease ). Jediná vlastnost reprodukčního čísla, která je nezávislá na epidemiologickém modelu, je to, že když je menší než jedna, epidemie ustupuje, a když větší než jedna, epidemie zrychluje. Důvod, proč je reprodukční číslo R závislé na epidemiologickém modelu, je zejména ten, že toto číslo říká, kolik infikovaný člověk průměrně nakazí dalších lidí, ale neříká např. za jak dlouho. Pokud tedy máme nějakou epidemickou křivku a vybereme na ní nějaký úsek, kde R není příliš extrémně velké, tak když tento úsek roztáhneme v čase tak, že lidé v tomto úseku nakažliví nakazí stejný počet lidí, ale za delší čas, reprodukční číslo zůstane stejné, nicméně dynamika epidemie se přesto tímto časovým roztažením promění. Pokud tedy chceme z epidemiologických dat zrekonstruovat reprodukční číslo R, musíme zároveň specifikovat jaký konkrétní používáme epidemiologický model a někdy dokonce i další parametry.
-
-Zde zobrazený poměr počtu infikovaných za posledních a předchozích n dní má oproti tomu přímočarou interpretaci nezávislou na použitém modelu, protože tento poměr je dán k fixnímu časovému intervalu. Ukazuje se, že velmi dobrou shodu s reprodukčním číslem lze dosáhnout pro hodnotu n rovnu 6 a 7.
-
-![](https://github.com/vizdat/covid/blob/master/14_i7r_aa_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_ab_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_ba_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_bb_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_bc_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_bd_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_be_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_bf_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-
-
 ### Týdenní koeficient celkového počtu infikovaných
 
 Týdenní koeficient celkového počtu infikovaných je definovaný jako aktuální hodnota celkového (tj. kumulativního) počtu infikovaných děleno touto hodnotou o sedm dní zpět. Význam této hodnoty je analogický "rychlostnímu stupni" šíření nákazy - pokud tato hodnota zůstává v nějakém období zhruba konstantní a větší než 1, potom v tomto období probíhá zhruba exponenciální růst celkového počtu infikovaných. Pokud tato hodnota roste, pak je růst celkového počtu infikovaných dokonce ještě rychlejší než exponenciální, pokud klesá, pak je pomalejší, než exponenciální:
@@ -153,6 +137,24 @@ Týdenní koeficient celkového počtu obětí je definován jako aktuální hod
 ![](https://github.com/vizdat/covid/blob/master/02_oK_aa_sp_Tydenni_koeficient_celkoveho_poctu_obeti.svg)
 ![](https://github.com/vizdat/covid/blob/master/02_oK_ab_sp_Tydenni_koeficient_celkoveho_poctu_obeti_omezene_meritko.svg)
 ![](https://github.com/vizdat/covid/blob/master/02_oK_ba_EU_Tydenni_koeficient_celkoveho_poctu_obeti.svg)
+
+
+### Poměr počtu infikovaných za posledních a předchozích 7 dní
+
+Poměr počtu infikovaných za posledních a předchozích n dní je jedním z možných měřítek, které můžeme použít pro ohodnocení aktuální rychlosti šíření epidemie. Pokud je tento poměr menší než jedna, epidemie ustupuje, protože za posledních n dní přibylo méně infikovaných než za n dní ještě předtím (tedy v období mezi 2n a n dny zpětně). Pokud je naopak tento poměr větší než jedna, epidemie stále zrychluje. 
+
+Vhodnou volbou hodnoty n lze navíc získat celkem dobrou aproximaci tzv. reprodukčního čísla R (viz např. zde https://cs.wikipedia.org/wiki/Reproduk%C4%8Dn%C3%AD_%C4%8D%C3%ADslo nebo zde https://en.wikipedia.org/wiki/Basic_reproduction_number ). Je zde ale důležitý rozdíl - hodnota reprodukčního čísla R  je závislá na použitém epidemiologickém modelu (nejjednodušší epidemiologické modely - výčet samozřejmě není zdaleka úplný - viz zde https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology či zde https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_disease ). Jediná vlastnost reprodukčního čísla, která je nezávislá na epidemiologickém modelu, je to, že když je menší než jedna, epidemie ustupuje, a když větší než jedna, epidemie zrychluje. Důvod, proč je reprodukční číslo R závislé na epidemiologickém modelu, je zejména ten, že toto číslo říká, kolik infikovaný člověk průměrně nakazí dalších lidí, ale neříká např. za jak dlouho. Pokud tedy máme nějakou epidemickou křivku a vybereme na ní nějaký úsek, kde R není příliš extrémně velké, tak když tento úsek roztáhneme v čase tak, že lidé v tomto úseku nakažliví nakazí stejný počet lidí, ale za delší čas, reprodukční číslo zůstane stejné, nicméně dynamika epidemie se přesto tímto časovým roztažením promění. Pokud tedy chceme z epidemiologických dat zrekonstruovat reprodukční číslo R, musíme zároveň specifikovat jaký konkrétní používáme epidemiologický model a někdy dokonce i další parametry.
+
+Zde zobrazený poměr počtu infikovaných za posledních a předchozích n dní má oproti tomu přímočarou interpretaci nezávislou na použitém modelu, protože tento poměr je dán k fixnímu časovému intervalu. Ukazuje se, že velmi dobrou shodu s reprodukčním číslem lze dosáhnout pro hodnotu n rovnu 6 a 7.
+
+![](https://github.com/vizdat/covid/blob/master/14_i7r_aa_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/14_i7r_ab_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/14_i7r_ba_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/14_i7r_bb_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/14_i7r_bc_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/14_i7r_bd_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/14_i7r_be_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/14_i7r_bf_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
 
 
 ### Vybrané grafy
