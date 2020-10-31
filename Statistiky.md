@@ -32,6 +32,10 @@ Grafy počtu infikovaných na milión obyvatel - země EU:
 
 ![](https://github.com/vizdat/covid/blob/master/05_iM_bb_EU_Pocet_infikovanych_na_milion_obyvatel_omezene_meritko.svg)
 
+Graf počtu infikovaných na milión obyvatel - 5 nejpromořenějších zemí světa a východní Evropa:
+
+![](https://github.com/vizdat/covid/blob/master/05_iM_ca_top_Pocet_infikovanych_na_milion_obyvatel.svg)
+
 
 ### Počet obětí na milión obyvatel
 
