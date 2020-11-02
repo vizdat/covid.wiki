@@ -36,6 +36,10 @@ Graf počtu infikovaných na milión obyvatel - 5 nejpromořenějších zemí sv
 
 ![](https://github.com/vizdat/covid/blob/master/05_iM_ca_top_Pocet_infikovanych_na_milion_obyvatel.svg)
 
+Graf počtu infikovaných na milión obyvatel - 5 nejpromořenějších států USA:
+
+![](https://github.com/vizdat/covid/blob/master/05_iM_cb_top_Pocet_infikovanych_na_milion_obyvatel.svg)
+
 
 ### Počet obětí na milión obyvatel
 
@@ -54,6 +58,10 @@ Grafy počtu obětí na milión obyvatel - země EU:
 Graf počtu obětí na milión obyvatel - 5 zemí světa s největší mortalitou a výběr zemí východní Evropy:
 
 ![](https://github.com/vizdat/covid/blob/master/03_oM_ca_top_Pocet_obeti_na_milion_obyvatel.svg)
+
+Graf počtu obětí na milión obyvatel - 5 států USA s největší mortalitou:
+
+![](https://github.com/vizdat/covid/blob/master/03_oM_cb_top_Pocet_obeti_na_milion_obyvatel.svg)
 
 
 ### Počet vyléčených na milión obyvatel
