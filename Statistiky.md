@@ -66,7 +66,7 @@ Graf počtu obětí na milión obyvatel - 5 států USA s největší mortalitou
 
 ### Počet vyléčených na milión obyvatel
 
-Co se týče počtu vyléčených, ne všechny země aktualizují tento údaj pravidelně (např. Norsko tento údaj aktualizovalo jen několikrát), některé jiné země tento údaj přestaly aktualizovat až po dlouhé době (Španělsko), další země tento údaj neposkytují vůbec, anebo je zavádějící - např. Velká Británie uvádí počty vyléčených pouze pro území typu Gibraltar atd., ale ne pro vlastní Británii,  ještě jiné ho zpětně anulovaly (Švédsko, které ale i před anulováním aktualizovalo počet vyléčených velice zřídka) - proto tyto země v tomto grafu nefigurují. Státy USA tento údaj neposkytují jednotlivě, ale USA jako celek uvádí sumární údaj. V grafu jsou uvedeny jen země, které tento údaj aktualizují celkem pravidelně - je zde ale ponecháno i Španělsko, které počet vyléčených přestalo aktualizovat po 18. květnu.
+Co se týče počtu vyléčených, ne všechny země aktualizují tento údaj pravidelně (např. Norsko tento údaj aktualizovalo jen několikrát), některé jiné země tento údaj přestaly aktualizovat až po dlouhé době (Španělsko, Belgie, USA), další země tento údaj neposkytují vůbec, anebo je zavádějící - např. Velká Británie uvádí počty vyléčených pouze pro území typu Gibraltar atd., ale ne pro vlastní Británii,  ještě jiné ho zpětně anulovaly (Švédsko, které ale i před anulováním aktualizovalo počet vyléčených velice zřídka) - proto tyto země v tomto grafu nefigurují. V grafu jsou uvedeny jen země, které tento údaj aktualizují celkem pravidelně.
 
 Graf počtu vyléčených na milión obyvatel - výběr zemí:
 
