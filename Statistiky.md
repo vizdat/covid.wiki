@@ -17,6 +17,8 @@ nadále už neaktualizované verze spreadsheetů:
 
 Ve všech grafech níže označuje popisek "EU_staré země" země EU před jejím rozšířením v roce 2003, zatímco popisek "EU_nové země" označuje země přijaté v roce 2003 a později.
 
+V grafech nejsou uvedeny země mající méně než 50000 obyvatel (např. Monako, Lichtenštejnsko, San Marino, Vatikán).
+
 
 ### Počet infikovaných na milión obyvatel
 
