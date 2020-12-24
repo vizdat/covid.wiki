@@ -17,8 +17,11 @@ nadále už neaktualizované verze spreadsheetů:
 
 Ve všech grafech níže označuje popisek "EU_staré země" země EU před jejím rozšířením v roce 2003, zatímco popisek "EU_nové země" označuje země přijaté v roce 2003 a později.
 
+**Pořadí popisek nemusí odpovídat aktuálnímu pořadí zemí, rozhodující je hodnota v grafu pro danou zemi, nikoliv pořadí popisky.**
+
 V grafech nejsou uvedeny země mající méně než 50000 obyvatel (např. Monako, Lichtenštejnsko, San Marino, Vatikán).
 
+**Dne 16.12.2020 bylo v České Republice zahájeno plošné antigenní testování. V průběhu tohoto testování je odhalováno velké množství bezpříznakových infikovaných, které významně zvyšuje křivku počtu infikovaných i všechny křivky odvozené od počtu infikovaných. Na průběh třetí vlny epidemie v Česku je proto nutné usuzovat z vývoje počtu obětí, který ukazuje reálný průběh epidemie, zatímco podle křivky počtu infikovaných by se mylně dospělo k razantnějšímu průběhu třetí vlny, než odpovídá skutečnosti. Nicméně nárůsty počtu infikovaných signalizující začátek třetí vlny začaly být patrné už týden před spuštěním plošného antigenního testování.**
 
 
 ### Počet infikovaných na milión obyvatel
