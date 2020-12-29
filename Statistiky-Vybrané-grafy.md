@@ -97,21 +97,6 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 ![](https://github.com/vizdat/covid/blob/master/30_spc_bf_Jizni_Korea_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
-### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Německo
-
-![](https://github.com/vizdat/covid/blob/master/30_spc_ha_Nemecko_pocet_infikovanych_a_aktivnich_pripadu.svg)
-
-![](https://github.com/vizdat/covid/blob/master/30_spc_hd_Nemecko_prirustek_infikovanych_a_aktivnich_pripadu.svg)
-
-![](https://github.com/vizdat/covid/blob/master/30_spc_hb_Nemecko_pocet_obeti.svg)
-
-![](https://github.com/vizdat/covid/blob/master/30_spc_he_Nemecko_prirustek_obeti.svg)
-
-![](https://github.com/vizdat/covid/blob/master/30_spc_hc_Nemecko_pomer_obeti_k_infikovanym.svg)
-
-![](https://github.com/vizdat/covid/blob/master/30_spc_hf_Nemecko_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
-
-
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Izrael
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ia_Izrael_pocet_infikovanych_a_aktivnich_pripadu.svg)
@@ -125,6 +110,21 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 ![](https://github.com/vizdat/covid/blob/master/30_spc_ic_Izrael_pomer_obeti_k_infikovanym.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/30_spc_if_Izrael_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
+
+
+### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Německo
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_ha_Nemecko_pocet_infikovanych_a_aktivnich_pripadu.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_hd_Nemecko_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_hb_Nemecko_pocet_obeti.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_he_Nemecko_prirustek_obeti.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_hc_Nemecko_pomer_obeti_k_infikovanym.svg)
+
+![](https://github.com/vizdat/covid/blob/master/30_spc_hf_Nemecko_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Česká Republika
