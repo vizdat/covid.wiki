@@ -117,13 +117,9 @@ Grafy poměru celkového počtu obětí k 18 dní zpožděnému celkovému počt
 
 ![](https://github.com/vizdat/covid/blob/master/10_o2i18d_aa_sp_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/10_o2i18d_ab_sp_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych_omezene_meritko.svg)
-
 Grafy poměru celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných - země EU:
 
 ![](https://github.com/vizdat/covid/blob/master/10_o2i18d_ba_EU_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych.svg)
-
-![](https://github.com/vizdat/covid/blob/master/10_o2i18d_bb_EU_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych_omezene_meritko.svg)
 
 
 ### Poměr celkového počtu obětí k celkovému počtu vyléčených
@@ -135,13 +131,9 @@ Grafy poměru celkového počtu obětí k celkovému počtu vyléčených - výb
 
 ![](https://github.com/vizdat/covid/blob/master/12_o2v_aa_sp_Pomer_obeti_k_poctu_vylecenych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/12_o2v_ab_sp_Pomer_obeti_k_poctu_vylecenych_omezene_meritko.svg)
-
 Grafy poměru celkového počtu obětí k celkovému počtu vyléčených - země EU:
 
 ![](https://github.com/vizdat/covid/blob/master/12_o2v_ba_EU_Pomer_obeti_k_poctu_vylecenych.svg)
-
-![](https://github.com/vizdat/covid/blob/master/12_o2v_bb_EU_Pomer_obeti_k_poctu_vylecenych_omezene_meritko.svg)
 
 
 ### Týdenní koeficient celkového počtu infikovaných
