@@ -79,13 +79,9 @@ Graf počtu vyléčených na milión obyvatel - výběr zemí:
 
 ![](https://github.com/vizdat/covid/blob/master/07_vM_aa_sp_Pocet_vylecenych_na_milion_obyvatel.svg)
 
-![](https://github.com/vizdat/covid/blob/master/07_vM_ab_sp_Pocet_vylecenych_na_milion_obyvatel.svg)
-
 Grafy počtu vyléčených na milión obyvatel - země EU:
 
 ![](https://github.com/vizdat/covid/blob/master/07_vM_ba_EU_Pocet_vylecenych_na_milion_obyvatel.svg)
-
-![](https://github.com/vizdat/covid/blob/master/07_vM_bb_EU_Pocet_vylecenych_na_milion_obyvatel_omezene_meritko.svg)
 
 
 ### Počet aktivních případů na milión obyvatel
@@ -96,13 +92,9 @@ Grafy počtu aktivních případů na milión obyvatel - výběr zemí:
 
 ![](https://github.com/vizdat/covid/blob/master/08_aM_aa_sp_Pocet_aktivnich_pripadu_na_milion_obyvatel.svg)
 
-![](https://github.com/vizdat/covid/blob/master/08_aM_ab_sp_Pocet_aktivnich_pripadu_na_milion_obyvatel_omezene_meritko.svg)
-
 Grafy počtu aktivních případů na milión obyvatel - země EU:
 
 ![](https://github.com/vizdat/covid/blob/master/08_aM_ba_EU_Pocet_aktivnich_pripadu_na_milion_obyvatel.svg)
-
-![](https://github.com/vizdat/covid/blob/master/08_aM_bb_EU_Pocet_aktivnich_pripadu_na_milion_obyvatel_omezene_meritko.svg)
 
 
 ### Poměr celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných
