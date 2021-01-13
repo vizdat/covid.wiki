@@ -31,13 +31,9 @@ Grafy počtu infikovaných na milión obyvatel - výběr zemí:
 
 ![](https://github.com/vizdat/covid/blob/master/05_iM_aa_sp_Pocet_infikovanych_na_milion_obyvatel.svg)
 
-![](https://github.com/vizdat/covid/blob/master/05_iM_ab_sp_Pocet_infikovanych_na_milion_obyvatel_omezene_meritko.svg)
-
 Grafy počtu infikovaných na milión obyvatel - země EU:
 
 ![](https://github.com/vizdat/covid/blob/master/05_iM_ba_EU_Pocet_infikovanych_na_milion_obyvatel.svg)
-
-![](https://github.com/vizdat/covid/blob/master/05_iM_bb_EU_Pocet_infikovanych_na_milion_obyvatel_omezene_meritko.svg)
 
 Graf počtu infikovaných na milión obyvatel - 5 nejpromořenějších zemí světa, průměr EU a výběr zemí východní Evropy:
 
@@ -54,13 +50,9 @@ Grafy počtu obětí na milión obyvatel - výběr zemí:
 
 ![](https://github.com/vizdat/covid/blob/master/03_oM_aa_sp_Pocet_obeti_na_milion_obyvatel.svg)
 
-![](https://github.com/vizdat/covid/blob/master/03_oM_ab_sp_Pocet_obeti_na_milion_obyvatel_omezene_meritko.svg)
-
 Grafy počtu obětí na milión obyvatel - země EU:
 
 ![](https://github.com/vizdat/covid/blob/master/03_oM_ba_EU_Pocet_obeti_na_milion_obyvatel.svg)
-
-![](https://github.com/vizdat/covid/blob/master/03_oM_bb_EU_Pocet_obeti_na_milion_obyvatel_omezene_meritko.svg)
 
 Graf počtu obětí na milión obyvatel - 5 zemí světa s největší mortalitou, průměr EU a výběr zemí východní Evropy:
 
