@@ -1,4 +1,4 @@
-### Vybrané grafy
+### Vybrané grafy do 2021.03.06
 
 Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků a poměru počtu obětí k několik dní zpožděnému počtu infikovaných pro vybrané země. 
 
