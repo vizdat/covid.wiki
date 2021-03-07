@@ -141,4 +141,4 @@ Zde zobrazený poměr počtu infikovaných za posledních a předchozích n dní
 
 ### Vybrané grafy
 
-Tato sekce byla přesunuta na stránku [Statistiky do 2021.03.06 Vybrané grafy](https://github.com/vizdat/covid/wiki/StatistikyVybran%C3%A9-grafy-do-2021.03.06)
+Tato sekce byla přesunuta na stránku [Statistiky do 2021.03.06 Vybrané grafy](https://github.com/vizdat/covid/wiki/Statistiky-Vybran%C3%A9-grafy-do-2021.03.06)
