@@ -24,121 +24,121 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: EU
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_da_EU_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_da_EU_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_dd_EU_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_dd_EU_prirustek_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_db_EU_pocet_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_db_EU_pocet_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_de_EU_prirustek_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_de_EU_prirustek_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_dc_EU_pomer_obeti_k_infikovanym.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_dc_EU_pomer_obeti_k_infikovanym.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_df_EU_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_df_EU_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: USA
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ea_USA_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ea_USA_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ed_USA_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ed_USA_prirustek_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_eb_USA_pocet_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_eb_USA_pocet_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ee_USA_prirustek_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ee_USA_prirustek_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ec_USA_pomer_obeti_k_infikovanym.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ec_USA_pomer_obeti_k_infikovanym.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ef_USA_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ef_USA_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Indie
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_fa_Indie_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_fa_Indie_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_fd_Indie_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_fd_Indie_prirustek_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_fb_Indie_pocet_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_fb_Indie_pocet_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_fe_Indie_prirustek_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_fe_Indie_prirustek_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_fc_Indie_pomer_obeti_k_infikovanym.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_fc_Indie_pomer_obeti_k_infikovanym.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ff_Indie_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ff_Indie_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Jižní Korea
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ba_Jizni_Korea_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ba_Jizni_Korea_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_bd_Jizni_Korea_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_bd_Jizni_Korea_prirustek_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_bb_Jizni_Korea_pocet_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_bb_Jizni_Korea_pocet_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_be_Jizni_Korea_prirustek_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_be_Jizni_Korea_prirustek_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_bc_Jizni_Korea_pomer_obeti_k_infikovanym.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_bc_Jizni_Korea_pomer_obeti_k_infikovanym.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_bf_Jizni_Korea_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_bf_Jizni_Korea_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Izrael
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ia_Izrael_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ia_Izrael_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_id_Izrael_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_id_Izrael_prirustek_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ib_Izrael_pocet_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ib_Izrael_pocet_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ie_Izrael_prirustek_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ie_Izrael_prirustek_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ic_Izrael_pomer_obeti_k_infikovanym.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ic_Izrael_pomer_obeti_k_infikovanym.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_if_Izrael_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_if_Izrael_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Německo
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ha_Nemecko_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ha_Nemecko_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_hd_Nemecko_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_hd_Nemecko_prirustek_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_hb_Nemecko_pocet_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_hb_Nemecko_pocet_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_he_Nemecko_prirustek_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_he_Nemecko_prirustek_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_hc_Nemecko_pomer_obeti_k_infikovanym.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_hc_Nemecko_pomer_obeti_k_infikovanym.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_hf_Nemecko_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_hf_Nemecko_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Slovensko
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ja_Slovensko_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ja_Slovensko_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_jd_Slovensko_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_jd_Slovensko_prirustek_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_jb_Slovensko_pocet_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_jb_Slovensko_pocet_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_je_Slovensko_prirustek_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_je_Slovensko_prirustek_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_jc_Slovensko_pomer_obeti_k_infikovanym.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_jc_Slovensko_pomer_obeti_k_infikovanym.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_jf_Slovensko_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_jf_Slovensko_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Česká Republika
 
 Dne 16.12.2020 bylo v České Republice zahájeno plošné antigenní testování. V průběhu tohoto testování bylo odhalováno velké množství bezpříznakových infikovaných, které nezanedbatelně zvyšovalo křivku počtu infikovaných i všechny křivky odvozené od počtu infikovaných. Na průběh třetí vlny epidemie v Česku bylo proto lépe usuzovat z vývoje počtu obětí, který ukazuje reálný průběh epidemie, zatímco podle křivky počtu infikovaných by se dospělo k razantnějšímu průběhu třetí vlny, než odpovídalo skutečnosti. Nicméně nárůsty počtu infikovaných signalizující začátek třetí vlny začaly být patrné už týden před spuštěním plošného antigenního testování.
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ca_Ceska_Republika_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ca_Ceska_Republika_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_cd_Ceska_Republika_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_cd_Ceska_Republika_prirustek_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_cb_Ceska_Republika_pocet_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_cb_Ceska_Republika_pocet_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ce_Ceska_Republika_prirustek_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ce_Ceska_Republika_prirustek_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_cc_Ceska_Republika_pomer_obeti_k_infikovanym.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_cc_Ceska_Republika_pomer_obeti_k_infikovanym.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_cf_Ceska_Republika_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_cf_Ceska_Republika_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
