@@ -7,6 +7,7 @@ Ve všech grafech níže označuje popisek "EU_staré země" země EU před jej�
 V grafech nejsou uvedeny země mající méně než 50000 obyvatel (např. Monako, Lichtenštejnsko, San Marino, Vatikán).
 
 
+
 ### Počet infikovaných na milión obyvatel
 
 Grafy počtu infikovaných na milión obyvatel - výběr zemí:
