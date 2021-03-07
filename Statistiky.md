@@ -35,34 +35,34 @@ Grafy počtu infikovaných na milión obyvatel - výběr zemí:
 
 Grafy počtu infikovaných na milión obyvatel - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/05_iM_ba_EU_Pocet_infikovanych_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_05_iM_ba_EU_Pocet_infikovanych_na_milion_obyvatel.svg)
 
 Graf počtu infikovaných na milión obyvatel - 5 nejpromořenějších zemí světa, průměr EU a výběr zemí východní Evropy:
 
-![](https://github.com/vizdat/covid/blob/master/05_iM_ca_top_Pocet_infikovanych_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_05_iM_ca_top_Pocet_infikovanych_na_milion_obyvatel.svg)
 
 Graf počtu infikovaných na milión obyvatel - 5 nejpromořenějších států USA a průměr USA celkem:
 
-![](https://github.com/vizdat/covid/blob/master/05_iM_cb_top_Pocet_infikovanych_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_05_iM_cb_top_Pocet_infikovanych_na_milion_obyvatel.svg)
 
 
 ### Počet obětí na milión obyvatel
 
 Grafy počtu obětí na milión obyvatel - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/03_oM_aa_sp_Pocet_obeti_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_03_oM_aa_sp_Pocet_obeti_na_milion_obyvatel.svg)
 
 Grafy počtu obětí na milión obyvatel - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/03_oM_ba_EU_Pocet_obeti_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_03_oM_ba_EU_Pocet_obeti_na_milion_obyvatel.svg)
 
 Graf počtu obětí na milión obyvatel - 5 zemí světa s největší mortalitou, průměr EU a výběr zemí východní Evropy:
 
-![](https://github.com/vizdat/covid/blob/master/03_oM_ca_top_Pocet_obeti_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_03_oM_ca_top_Pocet_obeti_na_milion_obyvatel.svg)
 
 Graf počtu obětí na milión obyvatel - 5 států USA s největší mortalitou a průměr USA:
 
-![](https://github.com/vizdat/covid/blob/master/03_oM_cb_top_Pocet_obeti_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_03_oM_cb_top_Pocet_obeti_na_milion_obyvatel.svg)
 
 
 ### Počet vyléčených na milión obyvatel
@@ -71,11 +71,11 @@ Co se týče počtu vyléčených, ne všechny země aktualizují tento údaj pr
 
 Graf počtu vyléčených na milión obyvatel - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/07_vM_aa_sp_Pocet_vylecenych_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_07_vM_aa_sp_Pocet_vylecenych_na_milion_obyvatel.svg)
 
 Grafy počtu vyléčených na milión obyvatel - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/07_vM_ba_EU_Pocet_vylecenych_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_07_vM_ba_EU_Pocet_vylecenych_na_milion_obyvatel.svg)
 
 
 ### Počet aktivních případů na milión obyvatel
@@ -84,11 +84,11 @@ Počet aktivních případů se počítá jako počet infikovaných minus počet
 
 Grafy počtu aktivních případů na milión obyvatel - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/08_aM_aa_sp_Pocet_aktivnich_pripadu_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_08_aM_aa_sp_Pocet_aktivnich_pripadu_na_milion_obyvatel.svg)
 
 Grafy počtu aktivních případů na milión obyvatel - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/08_aM_ba_EU_Pocet_aktivnich_pripadu_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_08_aM_ba_EU_Pocet_aktivnich_pripadu_na_milion_obyvatel.svg)
 
 
 ### Poměr celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných
@@ -101,11 +101,11 @@ Hodnota tohoto poměru i hodnota finální smrtnosti se může pro jednotlivé z
 
 Grafy poměru celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/10_o2i18d_aa_sp_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_10_o2i18d_aa_sp_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych.svg)
 
 Grafy poměru celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/10_o2i18d_ba_EU_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_10_o2i18d_ba_EU_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych.svg)
 
 
 ### Poměr celkového počtu obětí k celkovému počtu vyléčených
@@ -115,27 +115,27 @@ Toto ovšem platí po skončení epidemie, a tento poměr se od smrtnosti liší
 
 Grafy poměru celkového počtu obětí k celkovému počtu vyléčených - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/12_o2v_aa_sp_Pomer_obeti_k_poctu_vylecenych.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_12_o2v_aa_sp_Pomer_obeti_k_poctu_vylecenych.svg)
 
 Grafy poměru celkového počtu obětí k celkovému počtu vyléčených - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/12_o2v_ba_EU_Pomer_obeti_k_poctu_vylecenych.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_12_o2v_ba_EU_Pomer_obeti_k_poctu_vylecenych.svg)
 
 
 ### Týdenní koeficient celkového počtu infikovaných
 
 Týdenní koeficient celkového počtu infikovaných je definovaný jako aktuální hodnota celkového (tj. kumulativního) počtu infikovaných děleno touto hodnotou o sedm dní zpět. Význam této hodnoty je analogický "rychlostnímu stupni" šíření nákazy - pokud tato hodnota zůstává v nějakém období zhruba konstantní a větší než 1, potom v tomto období probíhá zhruba exponenciální růst celkového počtu infikovaných. Pokud tato hodnota roste, pak je růst celkového počtu infikovaných dokonce ještě rychlejší než exponenciální, pokud klesá, pak je pomalejší, než exponenciální:
 
-![](https://github.com/vizdat/covid/blob/master/01_iK_aa_sp_Tydenni_koeficient_celkoveho_poctu_infikovanych.svg)
-![](https://github.com/vizdat/covid/blob/master/01_iK_ba_EU_Tydenni_koeficient_celkoveho_poctu_infikovanych.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_01_iK_aa_sp_Tydenni_koeficient_celkoveho_poctu_infikovanych.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_01_iK_ba_EU_Tydenni_koeficient_celkoveho_poctu_infikovanych.svg)
 
 
 ### Týdenní koeficient celkového počtu obětí
 
 Týdenní koeficient celkového počtu obětí je definován jako aktuální hodnota celkového (tj. kumulativního) počtu obětí děleno touto hodnotou o sedm dní zpět. Jeho význam je analogický významu týdenního koeficientu celkového počtu infikovaných, nyní ale pro celkový počet obětí:
 
-![](https://github.com/vizdat/covid/blob/master/02_oK_aa_sp_Tydenni_koeficient_celkoveho_poctu_obeti.svg)
-![](https://github.com/vizdat/covid/blob/master/02_oK_ba_EU_Tydenni_koeficient_celkoveho_poctu_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_02_oK_aa_sp_Tydenni_koeficient_celkoveho_poctu_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_02_oK_ba_EU_Tydenni_koeficient_celkoveho_poctu_obeti.svg)
 
 
 ### Poměr počtu infikovaných za posledních a předchozích 7 dní
@@ -148,14 +148,14 @@ Málokterý model umožňuje zahrnout také nárazově zaváděná protiepidemic
 
 Zde zobrazený poměr počtu infikovaných za posledních a předchozích n dní má oproti tomu přímočarou interpretaci nezávislou na použitém modelu, protože tento poměr je dán k fixnímu časovému intervalu. Ukazuje se, že dobrou shodu s reprodukčním číslem lze dosáhnout pro hodnotu n rovnu 6 a 7. 
 
-![](https://github.com/vizdat/covid/blob/master/14_i7r_aa_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_ab_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_ba_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_bb_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_bc_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_bd_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_be_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/14_i7r_bf_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_14_i7r_aa_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_14_i7r_ab_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_14_i7r_ba_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_14_i7r_bb_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_14_i7r_bc_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_14_i7r_bd_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_14_i7r_be_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_14_i7r_bf_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
 
 
 ### Vybrané grafy
