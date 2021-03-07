@@ -1,6 +1,6 @@
 Autor: Pavel Brož
 
-(Na této stránce jsou zobrazeny statistiky pro období od 29.8.2020. Statistiky pro období od začátku pandemie do 7.3.2021 jsou přesunuty zde [https://github.com/vizdat/covid/wiki/Statistiky_do_2021.03.07](https://github.com/vizdat/covid/wiki/Statistiky_do_2021.03.07) )
+(Na této stránce jsou zobrazeny statistiky pro období od 29.8.2020. Statistiky pro období od začátku pandemie do 7.3.2021 jsou přesunuty zde [https://github.com/vizdat/covid/wiki/Statistiky-do-2021.03.07](https://github.com/vizdat/covid/wiki/Statistiky-do-2021.03.07) )
 
 Aktualizované grafy v závěru článku [https://www.osel.cz/11114-co-nam-mohou-prozradit-koronavirove-statistiky.html](https://www.osel.cz/11114-co-nam-mohou-prozradit-koronavirove-statistiky.html) : 
 
