@@ -1,28 +1,10 @@
 Autor: Pavel Brož
 
-Aktualizované grafy v závěru článku [https://www.osel.cz/11114-co-nam-mohou-prozradit-koronavirove-statistiky.html](https://www.osel.cz/11114-co-nam-mohou-prozradit-koronavirove-statistiky.html) : 
-
-spreadsheet ve formátu .ods (tento spreadsheet lze otevřít nejen v LibreOffice, ale také v MS Excel buďto z otevřeného Excelu volbou Otevřít ..., nebo klepnutím pravým tlačítkem myši na stažený soubor a volbou Otevřít v ..., nebo po asociaci přípony .ods, aby se soubory s ní otevíraly poklepáním):
-
-[https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD_v2.ods](https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD_v2.ods)
-
-nadále už neaktualizované verze spreadsheetů:
-
-[https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD_v2.xlsx](https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD_v2.xlsx)
-
-[https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD.ods](https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD.ods)
-
-[https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD.xlsx](https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD.xlsx)
-
-
 Ve všech grafech níže označuje popisek "EU_staré země" země EU před jejím rozšířením v roce 2003, zatímco popisek "EU_nové země" označuje země přijaté v roce 2003 a později.
 
 **Pořadí popisek nemusí odpovídat aktuálnímu pořadí zemí, rozhodující je hodnota v grafu pro danou zemi, nikoliv pořadí popisky.**
 
 V grafech nejsou uvedeny země mající méně než 50000 obyvatel (např. Monako, Lichtenštejnsko, San Marino, Vatikán).
-
-**Dne 16.12.2020 bylo v České Republice zahájeno plošné antigenní testování. V průběhu tohoto testování bylo odhalováno velké množství bezpříznakových infikovaných, které nezanedbatelně zvyšovalo křivku počtu infikovaných i všechny křivky odvozené od počtu infikovaných. Na průběh třetí vlny epidemie v Česku bylo proto lépe usuzovat z vývoje počtu obětí, který ukazuje reálný průběh epidemie, zatímco podle křivky počtu infikovaných by se dospělo k razantnějšímu průběhu třetí vlny, než odpovídalo skutečnosti. Nicméně nárůsty počtu infikovaných signalizující začátek třetí vlny začaly být patrné už týden před spuštěním plošného antigenního testování.**
-
 
 
 ### Počet infikovaných na milión obyvatel
