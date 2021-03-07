@@ -4,9 +4,11 @@ Aktualizované grafy v závěru článku [https://www.osel.cz/11114-co-nam-mohou
 
 spreadsheet ve formátu .ods (tento spreadsheet lze otevřít nejen v LibreOffice, ale také v MS Excel buďto z otevřeného Excelu volbou Otevřít ..., nebo klepnutím pravým tlačítkem myši na stažený soubor a volbou Otevřít v ..., nebo po asociaci přípony .ods, aby se soubory s ní otevíraly poklepáním):
 
-[https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD_v2.ods](https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD_v2.ods)
+[https://github.com/vizdat/covid/v3_2021.03.07/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD_v2.ods](https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD_v3.ods)
 
 nadále už neaktualizované verze spreadsheetů:
+
+[https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD_v2.ods](https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD_v2.ods)
 
 [https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD_v2.xlsx](https://github.com/vizdat/covid/blob/master/Coronavirov%C3%A1_epidemie-srovn%C3%A1n%C3%AD_zem%C3%AD_v2.xlsx)
 
