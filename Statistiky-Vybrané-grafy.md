@@ -9,17 +9,17 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: celosvětově
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_aa_celosvetove_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_aa_celosvetove_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ad_celosvetove_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ad_celosvetove_prirustek_infikovanych_a_aktivnich_pripadu.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ab_celosvetove_pocet_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ab_celosvetove_pocet_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ae_celosvetove_prirustek_obeti.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ae_celosvetove_prirustek_obeti.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_ac_celosvetove_pomer_obeti_k_infikovanym.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ac_celosvetove_pomer_obeti_k_infikovanym.svg)
 
-![](https://github.com/vizdat/covid/blob/master/30_spc_af_celosvetove_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_af_celosvetove_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: EU
