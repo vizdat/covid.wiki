@@ -9,7 +9,7 @@ Poměr počtu obětí k několik dní zpožděnému počtu infikovaných konverg
 Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro tři různé hodnoty n, konkrétně pro 6, 7 a 8 dní. Tato hodnota je dobrou aproximací reprodukčního čísla pro hodnotu n rovnou 6 nebo 7 (blíže pro hodnotu 7), vynesena je i hodnota pro n=8 dní.
 
 
-### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: celosvětově
+### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: celosvětově
 
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_aa_celosvetove_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
@@ -24,7 +24,7 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_af_celosvetove_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
-### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: EU
+### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: EU
 
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_da_EU_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
@@ -39,7 +39,7 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_df_EU_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
-### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: USA
+### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: USA
 
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ea_USA_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
@@ -99,7 +99,7 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_hf_Nemecko_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
-### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Polsko
+### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Polsko
 
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_la_Polsko_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
@@ -114,7 +114,7 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_lf_Polsko_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
-### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Slovensko
+### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Slovensko
 
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ja_Slovensko_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
