@@ -129,6 +129,21 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_jf_Slovensko_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
 
 
+### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Maďarsko
+
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ma_Madarsko_pocet_infikovanych_a_aktivnich_pripadu.svg)
+
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_md_Madarsko_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_mb_Madarsko_pocet_obeti.svg)
+
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_me_Madarsko_prirustek_obeti.svg)
+
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_mc_Madarsko_pomer_obeti_k_infikovanym.svg)
+
+![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_mf_Madarsko_pomer_infikovanych_za_poslednich_a_predchozich_n_dni.svg)
+
+
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Česká Republika
 
 Dne 16.12.2020 bylo v České Republice zahájeno plošné antigenní testování. V průběhu tohoto testování bylo odhalováno velké množství bezpříznakových infikovaných, které nezanedbatelně zvyšovalo křivku počtu infikovaných i všechny křivky odvozené od počtu infikovaných. Na průběh třetí vlny epidemie v Česku bylo proto lépe usuzovat z vývoje počtu obětí, který ukazuje reálný průběh epidemie, zatímco podle křivky počtu infikovaných by se dospělo k razantnějšímu průběhu třetí vlny, než odpovídalo skutečnosti. Nicméně nárůsty počtu infikovaných signalizující začátek třetí vlny začaly být patrné už týden před spuštěním plošného antigenního testování.
