@@ -146,8 +146,6 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Česká Republika
 
-Dne 16.12.2020 bylo v České Republice zahájeno plošné antigenní testování. V průběhu tohoto testování bylo odhalováno velké množství bezpříznakových infikovaných, které nezanedbatelně zvyšovalo křivku počtu infikovaných i všechny křivky odvozené od počtu infikovaných. Na průběh třetí vlny epidemie v Česku bylo proto lépe usuzovat z vývoje počtu obětí, který ukazuje reálný průběh epidemie, zatímco podle křivky počtu infikovaných by se dospělo k razantnějšímu průběhu třetí vlny, než odpovídalo skutečnosti. Nicméně nárůsty počtu infikovaných signalizující začátek třetí vlny začaly být patrné už týden před spuštěním plošného antigenního testování.
-
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_ca_Ceska_Republika_pocet_infikovanych_a_aktivnich_pripadu.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_30_spc_cd_Ceska_Republika_prirustek_infikovanych_a_aktivnich_pripadu.svg)
