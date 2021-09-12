@@ -1,6 +1,6 @@
 ### Vybrané grafy
 
-(Na této stránce jsou zobrazeny statistiky vybraných zemí za posledních 53 týdnů.
+Na této stránce jsou zobrazeny statistiky vybraných zemí za posledních 53 týdnů.
 
 Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků a poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní pro vybrané země. 
 
