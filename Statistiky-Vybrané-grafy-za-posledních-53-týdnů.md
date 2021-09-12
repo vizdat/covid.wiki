@@ -11,9 +11,9 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: celosvětově
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_aa_celosvetove_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_aa_celosvetove_pocet_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ad_celosvetove_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ad_celosvetove_prirustek_infikovanych.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ab_celosvetove_pocet_obeti.svg)
 
@@ -26,9 +26,9 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: EU
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_da_EU_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_da_EU_pocet_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_dd_EU_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_dd_EU_prirustek_infikovanych.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_db_EU_pocet_obeti.svg)
 
@@ -41,9 +41,9 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: USA
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ea_USA_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ea_USA_pocet_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ed_USA_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ed_USA_prirustek_infikovanych.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_eb_USA_pocet_obeti.svg)
 
@@ -56,9 +56,9 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Izrael
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ia_Izrael_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ia_Izrael_pocet_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_id_Izrael_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_id_Izrael_prirustek_infikovanych.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ib_Izrael_pocet_obeti.svg)
 
@@ -71,9 +71,9 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Rakousko
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ka_Rakousko_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ka_Rakousko_pocet_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_kd_Rakousko_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_kd_Rakousko_prirustek_infikovanych.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_kb_Rakousko_pocet_obeti.svg)
 
@@ -86,9 +86,9 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Německo
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ha_Nemecko_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ha_Nemecko_pocet_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_hd_Nemecko_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_hd_Nemecko_prirustek_infikovanych.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_hb_Nemecko_pocet_obeti.svg)
 
@@ -101,9 +101,9 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Polsko
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_la_Polsko_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_la_Polsko_pocet_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ld_Polsko_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ld_Polsko_prirustek_infikovanych.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_lb_Polsko_pocet_obeti.svg)
 
@@ -116,9 +116,9 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Slovensko
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ja_Slovensko_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ja_Slovensko_pocet_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_jd_Slovensko_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_jd_Slovensko_prirustek_infikovanych.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_jb_Slovensko_pocet_obeti.svg)
 
@@ -131,9 +131,9 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Maďarsko
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ma_Madarsko_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ma_Madarsko_pocet_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_md_Madarsko_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_md_Madarsko_prirustek_infikovanych.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_mb_Madarsko_pocet_obeti.svg)
 
@@ -146,9 +146,9 @@ Poměr počtu infikovaných za posledních a předchozích n dní je vynesen pro
 
 ### Grafy celkového počtu infikovaných, obětí, odpovídajících denních přírůstků, poměru počtu obětí k několik dní zpožděnému počtu infikovaných, poměru infikovaných za posledních a předchozích 6, 7 a 8 dní: Česká Republika
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ca_Ceska_Republika_pocet_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_ca_Ceska_Republika_pocet_infikovanych.svg)
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_cd_Ceska_Republika_prirustek_infikovanych_a_aktivnich_pripadu.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_cd_Ceska_Republika_prirustek_infikovanych.svg)
 
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_30_spc_cb_Ceska_Republika_pocet_obeti.svg)
 
