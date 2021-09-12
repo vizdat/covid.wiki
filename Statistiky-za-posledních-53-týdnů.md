@@ -14,38 +14,38 @@ V grafech nejsou uvedeny země mající méně než 50000 obyvatel (např. Monak
 
 Grafy počtu infikovaných na milión obyvatel - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_05_iM_aa_sp_Pocet_infikovanych_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_05_iM_aa_sp_Pocet_infikovanych_na_milion_obyvatel.svg)
 
 Grafy počtu infikovaných na milión obyvatel - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_05_iM_ba_EU_Pocet_infikovanych_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_05_iM_ba_EU_Pocet_infikovanych_na_milion_obyvatel.svg)
 
 Graf počtu infikovaných na milión obyvatel - 5 nejpromořenějších zemí EU a průměr EU:
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_05_iM_ca_top_Pocet_infikovanych_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_05_iM_ca_top_Pocet_infikovanych_na_milion_obyvatel.svg)
 
 Graf počtu infikovaných na milión obyvatel - 5 nejpromořenějších států USA a průměr USA celkem:
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_05_iM_cb_top_Pocet_infikovanych_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_05_iM_cb_top_Pocet_infikovanych_na_milion_obyvatel.svg)
 
 
 ### Počet obětí na milión obyvatel
 
 Grafy počtu obětí na milión obyvatel - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_03_oM_aa_sp_Pocet_obeti_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_03_oM_aa_sp_Pocet_obeti_na_milion_obyvatel.svg)
 
 Grafy počtu obětí na milión obyvatel - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_03_oM_ba_EU_Pocet_obeti_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_03_oM_ba_EU_Pocet_obeti_na_milion_obyvatel.svg)
 
 Graf počtu obětí na milión obyvatel - 5 zemí EU s největší mortalitou a průměr EU:
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_03_oM_ca_top_Pocet_obeti_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_03_oM_ca_top_Pocet_obeti_na_milion_obyvatel.svg)
 
 Graf počtu obětí na milión obyvatel - 5 států USA s největší mortalitou a průměr USA:
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_03_oM_cb_top_Pocet_obeti_na_milion_obyvatel.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_03_oM_cb_top_Pocet_obeti_na_milion_obyvatel.svg)
 
 
 ### Poměr celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných
@@ -58,11 +58,11 @@ Hodnota tohoto poměru i hodnota finální smrtnosti se může pro jednotlivé z
 
 Grafy poměru celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných - výběr zemí:
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_10_o2i18d_aa_sp_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_10_o2i18d_aa_sp_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych.svg)
 
 Grafy poměru celkového počtu obětí k 18 dní zpožděnému celkovému počtu infikovaných - země EU:
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_10_o2i18d_ba_EU_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_10_o2i18d_ba_EU_Pomer_obeti_k_18_dni_zpozdenemu_poctu_infikovanych.svg)
 
 
 ### Poměr počtu infikovaných za posledních a předchozích 7 dní
@@ -75,11 +75,11 @@ Málokterý model umožňuje zahrnout také nárazově zaváděná protiepidemic
 
 Zde zobrazený poměr počtu infikovaných za posledních a předchozích n dní má oproti tomu přímočarou interpretaci nezávislou na použitém modelu, protože tento poměr je dán k fixnímu časovému intervalu. Ukazuje se, že dobrou shodu s reprodukčním číslem lze dosáhnout pro hodnotu n rovnu 6 a 7. 
 
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_14_i7r_aa_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_14_i7r_ab_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_14_i7r_ba_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_14_i7r_bb_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_14_i7r_bc_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_14_i7r_bd_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_14_i7r_be_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v3_14_i7r_bf_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_14_i7r_aa_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_14_i7r_ab_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_14_i7r_ba_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_14_i7r_bb_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_14_i7r_bc_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_14_i7r_bd_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_14_i7r_be_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
+![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_14_i7r_bf_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
