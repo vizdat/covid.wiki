@@ -1,7 +1,5 @@
 Autor: Pavel Brož
 
-(Na této stránce jsou zobrazeny statistiky pro období od 29.8.2020. Statistiky pro období od začátku pandemie do 6.3.2021 jsou přesunuty zde [https://github.com/vizdat/covid/wiki/Statistiky-do-2021.03.06](https://github.com/vizdat/covid/wiki/Statistiky-do-2021.03.06) )
-
 Aktualizované grafy v závěru článku [https://www.osel.cz/11114-co-nam-mohou-prozradit-koronavirove-statistiky.html](https://www.osel.cz/11114-co-nam-mohou-prozradit-koronavirove-statistiky.html) : 
 
 spreadsheet ve formátu .ods (tento spreadsheet lze otevřít nejen v LibreOffice, ale také v MS Excel buďto z otevřeného Excelu volbou Otevřít ..., nebo klepnutím pravým tlačítkem myši na stažený soubor a volbou Otevřít v ..., nebo po asociaci přípony .ods, aby se soubory s ní otevíraly poklepáním):
