@@ -156,8 +156,3 @@ Zde zobrazený poměr počtu infikovaných za posledních a předchozích n dní
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_14_i7r_bd_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_14_i7r_be_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
 ![](https://github.com/vizdat/covid/blob/master/v3_2021.03.07/v3_14_i7r_bf_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
-
-
-### Vybrané grafy
-
-Tato sekce byla přesunuta na stránku [Statistiky Vybrané grafy](https://github.com/vizdat/covid/wiki/Statistiky-Vybran%C3%A9-grafy)
