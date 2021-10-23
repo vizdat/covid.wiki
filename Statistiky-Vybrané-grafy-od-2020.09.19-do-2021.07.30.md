@@ -1,7 +1,5 @@
 ### Vybrané grafy
 
-(Na této stránce jsou zobrazeny statistiky vybraných zemí pro období od 29.8.2020. Statistiky pro období od začátku pandemie do 6.3.2021 jsou přesunuty zde https://github.com/vizdat/covid/wiki/Statistiky-Vybran%C3%A9-grafy-do-2021.03.06 )
-
 Grafy celkového počtu infikovaných, aktivních případů, vyléčených, obětí, odpovídajících denních přírůstků a poměru počtu obětí k několik dní zpožděnému počtu infikovaných pro vybrané země. 
 
 Poměr počtu obětí k několik dní zpožděnému počtu infikovaných konverguje k výsledné smrtnosti. Tento poměr je lépe vykreslit pro více možných zpoždění. V grafech jsou proto tyto poměry vyneseny pro 10 až 24 dní zpoždění (tedy patnáct různých křivek). Ke konci epidemie všech těchto patnáct křivek musí pro danou zemi konvergovat k výsledné smrtnosti, zatímco v průběhu epidemie udává rozptyl mezi křivkami maximální neurčitost pro smrtnost v dané zemi. Hodnota této smrtnosti se může v čase vyvíjet (např. pokud se daří efektivněji léčit onemocnění a tím i snižovat mortalitu), a také se může výrazně lišit mezi různými zeměmi (což nejčastěji koresponduje s tím, jak početná má ta která země zranitelné skupiny obyvatel, a také jak dobře je umí ochránit).
