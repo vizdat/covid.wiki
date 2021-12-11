@@ -75,6 +75,8 @@ Málokterý model umožňuje zahrnout také nárazově zaváděná protiepidemic
 
 Zde zobrazený poměr počtu infikovaných za posledních a předchozích n dní má oproti tomu přímočarou interpretaci nezávislou na použitém modelu, protože tento poměr je dán k fixnímu časovému intervalu. Ukazuje se, že dobrou shodu s reprodukčním číslem lze dosáhnout pro hodnotu n rovnu 6 a 7. 
 
+V České Republice i jinde se pro výpočet reprodukčního čísla používá podíl infikovaných za posledních 7 dní ku počtu infikovaných za interval 7 dní posunutý oproti prvému o pět dní dozadu. I tato hodnota je jen vhodnou aproximací, metod na výpočet (tzv. efektivního) reprodukčního čísla je vícero, každá z nich má své přednosti a nedostatky (viz např. srovnání několika metod zde: [Practical considerations for measuring the effective reproductive number, Rt](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7325187/) ). 
+
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_14_i7r_aa_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_14_i7r_ab_sp_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
 ![](https://github.com/vizdat/covid/blob/master/v4_2021.09.04/v4_14_i7r_ba_EU_Pomer_infikovanych_za_poslednich_a_predchozich_7_dni.svg)
